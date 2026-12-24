@@ -6,7 +6,7 @@ Apache-2.0, BSD, MPL-2.0) — AGPL, SSPL and BUSL are excluded because
 they are what stops you offering the thing as a hosted service. AI is
 filtered out rather than sought. Past snapshots live in [`archive/`](archive/).
 
-_Updated 2026-12-23 13:42 UTC · 391 projects_
+_Updated 2026-12-24 13:47 UTC · 389 projects_
 
 ## Self-hosted
 
@@ -16,16 +16,16 @@ _Updated 2026-12-23 13:42 UTC · 391 projects_
 | [coollabsio/coolify](https://github.com/coollabsio/coolify) | 68.6k | Apache-2.0 | PHP | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static… |
 | [usememos/memos](https://github.com/usememos/memos) | 65.3k | MIT | Go | Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a persona… |
 | [go-gitea/gitea](https://github.com/go-gitea/gitea) | 59.8k | MIT | Go | Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, c… |
-| [appwrite/appwrite](https://github.com/appwrite/appwrite) | 59.2k | BSD-3-Clause | TypeScript | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, R… |
+| [appwrite/appwrite](https://github.com/appwrite/appwrite) | 59.3k | BSD-3-Clause | TypeScript | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, R… |
 | [gogs/gogs](https://github.com/gogs/gogs) | 48.1k | MIT | Go | The painless way to host your own Git service |
 | [appsmithorg/appsmith](https://github.com/appsmithorg/appsmith) | 41.4k | Apache-2.0 | TypeScript | Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API. |
 | [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS) | 37.9k | Apache-2.0 | Go | CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system. |
 | [dokku/dokku](https://github.com/dokku/dokku) | 32.3k | MIT | Go | A docker-powered PaaS that helps you build and manage the lifecycle of applications |
 | [community-scripts/ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) | 30.4k | MIT | Shell | Proxmox VE Helper-Scripts (Community Edition) |
-| [ArchiveBox/ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) | 29.2k | MIT | Python | 🗃 Open source self-hosted web archiving. Takes URLs/browser history/bookmarks/Pocket/Pinboard/etc., saves HTM… |
-| [henrygd/beszel](https://github.com/henrygd/beszel) | 28.3k | MIT | Go | Lightweight server monitoring with historical data, docker stats, and alerts. |
+| [ArchiveBox/ArchiveBox](https://github.com/ArchiveBox/ArchiveBox) | 29.3k | MIT | Python | 🗃 Open source self-hosted web archiving. Takes URLs/browser history/bookmarks/Pocket/Pinboard/etc., saves HTM… |
+| [henrygd/beszel](https://github.com/henrygd/beszel) | 28.4k | MIT | Go | Lightweight server monitoring with historical data, docker stats, and alerts. |
 | [lissy93/dashy](https://github.com/lissy93/dashy) | 27.3k | MIT | Vue | 🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a… |
-| [m1k1o/neko](https://github.com/m1k1o/neko) | 22.8k | Apache-2.0 | Go | A self hosted virtual browser that runs in docker and uses WebRTC. |
+| [m1k1o/neko](https://github.com/m1k1o/neko) | 22.9k | Apache-2.0 | Go | A self hosted virtual browser that runs in docker and uses WebRTC. |
 | [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) | 18.0k | MIT | TypeScript | Free, Open Source, Self-Hosted WhatsApp API Gateway |
 | [suitenumerique/docs](https://github.com/suitenumerique/docs) | 17.1k | MIT | TypeScript | Docs is an open-source text editor: web-native, made for real-time collaboration, cleanly structured document… |
 | [Termix-SSH/Termix](https://github.com/Termix-SSH/Termix) | 16.3k | Apache-2.0 | TypeScript | Self-hosted, plugin-based server management. |
@@ -44,21 +44,21 @@ _Updated 2026-12-23 13:42 UTC · 391 projects_
 | [mayukh4/linux-android](https://github.com/mayukh4/linux-android) | 4.1k | MIT | Shell | Turn an old Android phone into a GPU-accelerated Linux desktop (XFCE4 / KDE Plasma / LXQt / MATE) or a Home A… |
 | [lklynet/aurral](https://github.com/lklynet/aurral) | 2.9k | MIT | TypeScript | Find new music, get it, and play it, all on your own server. |
 | [guillevc/yubal](https://github.com/guillevc/yubal) | 1.8k | MIT | Python | Self-hosted YouTube Music downloader. Tags, organizes, and keeps playlists in sync. |
+| [zyycn/codex-proxy-rs](https://github.com/zyycn/codex-proxy-rs) | 1.7k | Apache-2.0 | Rust | 基于 Rust 的低风控、高性能、自托管多账号透明代理网关 |
 | [Python-roborock/local_roborock_server](https://github.com/Python-roborock/local_roborock_server) | 1.6k | MIT | Python | Local HTTPS and MQTT cloud emulator for Roborock vacuums without rooting or hardware modifications |
 | [transmute-app/transmute](https://github.com/transmute-app/transmute) | 1.5k | MIT | Python | Self hosted file converter and compression tool for images, video, audio, json, excel and more. Supports over… |
+| [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | 1.5k | MIT | HTML | Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM… |
 | [theoephraim/awesome-cloudflare-selfhosted](https://github.com/theoephraim/awesome-cloudflare-selfhosted) | 1.5k | MIT | JavaScript | 🍊☁️ Open-source* apps that replace SaaS product + tools, running in your own Cloudflare account |
 | [artifact-keeper/artifact-keeper](https://github.com/artifact-keeper/artifact-keeper) | 1.5k | MIT | Rust | Open-source universal artifact registry. Drop-in Artifactory/Nexus alternative with 40+ package formats, secu… |
-| [RitOnchain/opentick](https://github.com/RitOnchain/opentick) | 1.4k | MIT | HTML | Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM… |
-| [291-Group/LAN-Orangutan](https://github.com/291-Group/LAN-Orangutan) | 1.2k | MIT | Go | LAN-Orangutan is a self-hosted network discovery tool. Find every device on your LAN, label and group them, s… |
 
 ## Monitoring & analytics
 
 | Repo | Stars | Licence | Language | Description |
 |---|---:|---|---|---|
 | [apache/superset](https://github.com/apache/superset) | 76.1k | Apache-2.0 | Python | Apache Superset is a Data Visualization and Data Exploration Platform |
-| [prometheus/prometheus](https://github.com/prometheus/prometheus) | 68.5k | Apache-2.0 | Go | The Prometheus monitoring system and time series database. |
+| [prometheus/prometheus](https://github.com/prometheus/prometheus) | 68.4k | Apache-2.0 | Go | The Prometheus monitoring system and time series database. |
 | [huginn/huginn](https://github.com/huginn/huginn) | 50.9k | MIT | Ruby | Create agents that monitor and act on your behalf. Your agents are standing by! |
-| [duckdb/duckdb](https://github.com/duckdb/duckdb) | 44.3k | MIT | C++ | DuckDB is a high-performance analytical database system |
+| [duckdb/duckdb](https://github.com/duckdb/duckdb) | 44.4k | MIT | C++ | DuckDB is a high-performance analytical database system |
 | [umami-software/umami](https://github.com/umami-software/umami) | 41.0k | MIT | TypeScript | Umami is a privacy-first web and product analytics platform. Traffic, campaigns, behavior, conversions, and r… |
 | [influxdata/influxdb](https://github.com/influxdata/influxdb) | 31.9k | Apache-2.0 | Rust | Scalable datastore for metrics, events, and real-time analytics |
 | [getredash/redash](https://github.com/getredash/redash) | 28.9k | BSD-2-Clause | TypeScript | Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. |
@@ -91,7 +91,7 @@ _Updated 2026-12-23 13:42 UTC · 391 projects_
 | [ClickHouse/ClickStack](https://github.com/ClickHouse/ClickStack) | 10.2k | MIT | TypeScript | Resolve production issues, fast. An open source observability platform unifying session replays, logs, metric… |
 | [prometheus-operator/prometheus-operator](https://github.com/prometheus-operator/prometheus-operator) | 10.0k | Apache-2.0 | Go | Prometheus Operator creates/configures/manages Prometheus clusters atop Kubernetes |
 | [LibreHardwareMonitor/LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) | 9.7k | MPL-2.0 | C# | Libre Hardware Monitor is free software that can monitor the temperature sensors, fan speeds, voltages, load… |
-| [Abdenasser/neohtop](https://github.com/Abdenasser/neohtop) | 9.6k | MIT | Svelte | 💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri & Svelte) |
+| [Abdenasser/neohtop](https://github.com/Abdenasser/neohtop) | 9.7k | MIT | Svelte | 💪🏻 Blazing-fast system monitoring for your desktop (built with Rust, Tauri & Svelte) |
 | [flightlessmango/MangoHud](https://github.com/flightlessmango/MangoHud) | 9.4k | MIT | C | A Vulkan and OpenGL overlay for monitoring FPS, temperatures, CPU/GPU load and more. |
 | [prometheus/alertmanager](https://github.com/prometheus/alertmanager) | 8.8k | Apache-2.0 | Go | Prometheus Alertmanager |
 | [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | 7.9k | Apache-2.0 | Go | OpenTelemetry Collector |
@@ -130,13 +130,13 @@ _Updated 2026-12-23 13:42 UTC · 391 projects_
 | [rpbouman/huey](https://github.com/rpbouman/huey) | 642 | MIT | JavaScript | Browser-based data analytics & BI with DuckDB-WASM. Privacy-first: your data stays local; no server required. |
 | [daledavies/jump](https://github.com/daledavies/jump) | 604 | MIT | PHP | Jump is a self-hosted startpage and real-time status page for your server designed to be simple, stylish, fas… |
 | [apecloud/myduckserver](https://github.com/apecloud/myduckserver) | 598 | Apache-2.0 | Go | Unified MySQL, Postgres & FlightSQL Server, Powered by DuckDB. |
-| [mrshu/github-statuses](https://github.com/mrshu/github-statuses) | 584 | MIT | JavaScript | The "Missing GitHub Status Page" -- a Flat Data attempt at historically documenting GitHub statuses |
+| [mrshu/github-statuses](https://github.com/mrshu/github-statuses) | 583 | MIT | JavaScript | The "Missing GitHub Status Page" -- a Flat Data attempt at historically documenting GitHub statuses |
 | [kOlapsis/maintenant](https://github.com/kOlapsis/maintenant) | 556 | Apache-2.0 | Go | Self-hosted monitoring for Docker, Kubernetes and uptime. Single Go binary, no agent config, live alerts. Dro… |
 | [tadhglewis/issue-status](https://github.com/tadhglewis/issue-status) | 432 | MIT | TypeScript | A flexible, modern and blazingly fast ☄️ status page |
 | [tellery/tellery](https://github.com/tellery/tellery) | 359 | Apache-2.0 | TypeScript | Tellery lets you build metrics using SQL and bring them to your team. As easy as using a document. As powerfu… |
 | [DataWithBaraa/sql-data-analytics-project](https://github.com/DataWithBaraa/sql-data-analytics-project) | 317 | MIT | TSQL | Exploratory data analysis and advanced analytics in SQL, from the first look at the data to a customer report… |
 | [mehatab/fettle](https://github.com/mehatab/fettle) | 282 | Apache-2.0 | TypeScript | Free GitHub-powered beautiful status page utilizing GitHub Pages, Actions, and Issues for real-time updates a… |
-| [cnstlungu/portable-data-stack-dagster](https://github.com/cnstlungu/portable-data-stack-dagster) | 265 | MIT | Python | A portable Datamart and Business Intelligence suite built with Docker, Dagster, dbt, DuckDB and Superset |
+| [cnstlungu/portable-data-stack-dagster](https://github.com/cnstlungu/portable-data-stack-dagster) | 264 | MIT | Python | A portable Datamart and Business Intelligence suite built with Docker, Dagster, dbt, DuckDB and Superset |
 | [DevXDojo/PongHub](https://github.com/DevXDojo/PongHub) | 227 | MIT | Go | Free endpoint monitoring. One-click deployment. |
 | [HirziDevs/PteroStats](https://github.com/HirziDevs/PteroStats) | 226 | MIT | JavaScript | PteroStats is a Discord App/Bot designed to check Pterodactyl or Pelican Panel stats and post it to your Disc… |
 | [HDVinnie/TrackerHub](https://github.com/HDVinnie/TrackerHub) | 197 | MIT | Markdown | Monitor tracker uptime |
@@ -154,7 +154,7 @@ _Updated 2026-12-23 13:42 UTC · 391 projects_
 | [wagtail/wagtail](https://github.com/wagtail/wagtail) | 20.9k | BSD-3-Clause | Python | A Django content management system focused on flexibility and user experience |
 | [decaporg/decap-cms](https://github.com/decaporg/decap-cms) | 19.5k | MIT | JavaScript | A Git-based CMS for static site generators (formerly Netlify CMS) |
 | [getgrav/grav](https://github.com/getgrav/grav) | 15.8k | MIT | PHP | Modern, Crazy Fast, Ridiculously Easy and Amazingly Powerful Flat-File CMS powered by PHP, Markdown, Twig, an… |
-| [emdash-cms/emdash](https://github.com/emdash-cms/emdash) | 14.9k | MIT | TypeScript | EmDash is a full-stack TypeScript CMS based on Astro; the spiritual successor to WordPress |
+| [emdash-cms/emdash](https://github.com/emdash-cms/emdash) | 15.0k | MIT | TypeScript | EmDash is a full-stack TypeScript CMS based on Astro; the spiritual successor to WordPress |
 | [tinacms/tinacms](https://github.com/tinacms/tinacms) | 13.9k | Apache-2.0 | TypeScript | TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is st… |
 | [vesoft-inc/nebula](https://github.com/vesoft-inc/nebula) | 12.5k | Apache-2.0 | C++ | A distributed, fast open-source graph database featuring horizontal scalability and high availability |
 | [keystonejs/keystone](https://github.com/keystonejs/keystone) | 10.0k | MIT | TypeScript | The superpowered headless CMS for Node.js — built with GraphQL and React |
@@ -178,7 +178,7 @@ _Updated 2026-12-23 13:42 UTC · 391 projects_
 | [lunarphp/lunar](https://github.com/lunarphp/lunar) | 3.8k | MIT | PHP | An open-source package that brings the power of modern headless e-commerce functionality to Laravel. |
 | [doramart/DoraCMS](https://github.com/doramart/DoraCMS) | 3.6k | MIT | JavaScript | DoraCMS 是一个基于 EggJS 3.x + Vue 3 + TypeScript 的现代化内容管理系统，采用 pnpm monorepo 架构管理。它不仅仅是一个 CMS 系统，更是一个优秀的企业级应用架构实践。 |
 | [terminusdb/terminusdb](https://github.com/terminusdb/terminusdb) | 3.5k | Apache-2.0 | Prolog | TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merg… |
-| [microweber/microweber](https://github.com/microweber/microweber) | 3.4k | MIT | HTML | Drag and Drop Website Builder and CMS with E-commerce |
+| [microweber/microweber](https://github.com/microweber/microweber) | 3.5k | MIT | HTML | Drag and Drop Website Builder and CMS with E-commerce |
 | [gamosoft/NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) | 2.9k | MIT | JavaScript | Your Self-Hosted Knowledge Base |
 | [Paymenter/Paymenter](https://github.com/Paymenter/Paymenter) | 2.9k | MIT | PHP | Free and open-source webshop solution for hostings |
 | [logamee/lin-cms-vue](https://github.com/logamee/lin-cms-vue) | 2.8k | MIT | JavaScript | 🔆 Vue+ElementPlus构建的CMS开发框架 |
@@ -196,31 +196,32 @@ _Updated 2026-12-23 13:42 UTC · 391 projects_
 | [aimeos/aimeos-symfony](https://github.com/aimeos/aimeos-symfony) | 1.6k | MIT | CSS | Symfony e-commerce bundle for professional, ultra fast online shops, complex B2B applications and #gigacommer… |
 | [kirilkirkov/Ecommerce-CodeIgniter-Bootstrap](https://github.com/kirilkirkov/Ecommerce-CodeIgniter-Bootstrap) | 1.4k | MIT | PHP | Responsive, Multi-Vendor, MultiLanguage Online Store Platform (shopping cart solution) |
 | [perber/leafwiki](https://github.com/perber/leafwiki) | 1.3k | MIT | Go | LeafWiki - Self-hosted wiki. Single Go binary, SQLite, Markdown on disk. No external database required. |
-| [filtalgo/Filtmall-Shopping-Skill](https://github.com/filtalgo/Filtmall-Shopping-Skill) | 1.2k | Apache-2.0 | Python | Agent-native shopping for extreme value: verifiable same-product price evidence, checkout, orders, delivery,… |
 | [brufdev/many-notes](https://github.com/brufdev/many-notes) | 1.1k | MIT | PHP | Markdown note-taking web application designed for simplicity |
+| [filtalgo/Filtmall-Shopping-Skill](https://github.com/filtalgo/Filtmall-Shopping-Skill) | 1.1k | Apache-2.0 | Python | Agent-native shopping for extreme value: verifiable same-product price evidence, checkout, orders, delivery,… |
 | [saleor/saleor-dashboard](https://github.com/saleor/saleor-dashboard) | 1.1k | BSD-3-Clause | TypeScript | A GraphQL-powered, single-page dashboard application for Saleor. |
-| [directus-labs/agency-os](https://github.com/directus-labs/agency-os) | 996 | MIT | Vue | The open source operating system for digital agencies. Built with Directus and Nuxt. |
-| [Domainsun/awesome-chinese-secondhand-slang](https://github.com/Domainsun/awesome-chinese-secondhand-slang) | 950 | MIT |  | 🐟 中国二手交易暗语全书与避坑合规指南 (闲鱼 / 转转 / 小红书 4,476+ 条实战暗号变体、卖家潜台词透视与买家验货防割指南) |
+| [directus-labs/agency-os](https://github.com/directus-labs/agency-os) | 997 | MIT | Vue | The open source operating system for digital agencies. Built with Directus and Nuxt. |
+| [Domainsun/awesome-chinese-secondhand-slang](https://github.com/Domainsun/awesome-chinese-secondhand-slang) | 951 | MIT |  | 🐟 中国二手交易暗语全书与避坑合规指南 (闲鱼 / 转转 / 小红书 4,476+ 条实战暗号变体、卖家潜台词透视与买家验货防割指南) |
 | [Erudika/scoold](https://github.com/Erudika/scoold) | 919 | Apache-2.0 | Java | The Stack Overflow clone for your team (self-hosted or hosted) |
 | [withstudiocms/studiocms](https://github.com/withstudiocms/studiocms) | 847 | MIT | TypeScript | Dedicated SSR (Server-side-rendered) Astro native Headless CMS, built from the ground up for the Astro commun… |
 | [zce/velite](https://github.com/zce/velite) | 827 | MIT | TypeScript | Turns Markdown / MDX, YAML, JSON, or others into app's data layer with Zod schema. |
-| [NucleoidAI/Nucleoid](https://github.com/NucleoidAI/Nucleoid) | 775 | Apache-2.0 | Rust | Logic Language 🌱🐋🌍 |
+| [NucleoidAI/Nucleoid](https://github.com/NucleoidAI/Nucleoid) | 776 | Apache-2.0 | Rust | Logic Language 🌱🐋🌍 |
 | [chapter-three/next-drupal](https://github.com/chapter-three/next-drupal) | 710 | MIT | TypeScript | Next.js for Drupal has everything you need to build a next-generation front-end for your Drupal site: SSG, SS… |
 | [rasadov/EcommerceAPI](https://github.com/rasadov/EcommerceAPI) | 695 | Apache-2.0 | Go | Modular e-commerce backend with a GraphQL gateway and gRPC microservices for accounts, products, orders, paym… |
 | [diefenbach/django-lfs](https://github.com/diefenbach/django-lfs) | 641 | BSD-3-Clause | Python | A complete online shop for Django: storefront, checkout and management interface. |
 | [nolebase/nolebase](https://github.com/nolebase/nolebase) | 635 | MIT | Markdown | A place to record memories, knowledge and ideas \| 记录回忆，知识和畅想的地方 |
 | [gentics/mesh](https://github.com/gentics/mesh) | 594 | Apache-2.0 | Java | Gentics Mesh - The open source headless CMS for developers |
+| [fastschema/fastschema](https://github.com/fastschema/fastschema) | 575 | MIT | Go | All-in-One Backend as a Service with Headless CMS Power |
 | [webreinvent/vaahcms](https://github.com/webreinvent/vaahcms) | 573 | MIT | PHP | VaahCMS is a laravel based open-source web application development platform shipped with a headless content m… |
 | [fluentcms/FluentCMS](https://github.com/fluentcms/FluentCMS) | 568 | MIT | C# | ASP.NET Core Blazor Content Management System (CMS) |
 | [TryGhost/Ghost-CLI](https://github.com/TryGhost/Ghost-CLI) | 503 | MIT | JavaScript | CLI Tool for installing & updating Ghost |
 | [frappe/wiki](https://github.com/frappe/wiki) | 474 | MIT | Python | Free and Open Source Wiki built on top of Frappe |
-| [wenlan-app/wenlan](https://github.com/wenlan-app/wenlan) | 469 | Apache-2.0 | Rust | One brain for you, your team, and your agents. Keep docs up to date and sync rules and skills to the files yo… |
+| [wenlan-app/wenlan](https://github.com/wenlan-app/wenlan) | 468 | Apache-2.0 | Rust | One brain for you, your team, and your agents. Keep docs up to date and sync rules and skills to the files yo… |
 | [Sitecore/jss](https://github.com/Sitecore/jss) | 273 | Apache-2.0 | TypeScript | Software development kit for JavaScript developers building web applications with Sitecore Experience Platform |
 | [typedb/typedb-studio](https://github.com/typedb/typedb-studio) | 236 | MPL-2.0 | TypeScript | TypeDB Studio: An interactive visual environment for TypeDB |
 | [tx7do/go-wind-cms](https://github.com/tx7do/go-wind-cms) | 232 | MIT | TypeScript | Go full-stack headless content platform on go-kratos: Protobuf as the single API contract with Go/TypeScript/… |
 | [cedricdelpoux/google-docs-sync](https://github.com/cedricdelpoux/google-docs-sync) | 218 | MIT | JavaScript | Local Markdown or MDX cache of your Google Docs, mirroring the Drive folder tree: incremental sync, images, G… |
 | [o2sdev/openselfservice](https://github.com/o2sdev/openselfservice) | 191 | MIT | TypeScript | Open Self Service - The Open Source Composable Frontend for Customer Portals |
-| [bormaxi8080/osint-timeline](https://github.com/bormaxi8080/osint-timeline) | 163 | MIT | Python | Weekly OSINT research digest: manually selected tools, services, datasets, repositories, and investigations.… |
+| [bormaxi8080/osint-timeline](https://github.com/bormaxi8080/osint-timeline) | 164 | MIT | Python | Weekly OSINT research digest: manually selected tools, services, datasets, repositories, and investigations.… |
 | [getkirby/kql](https://github.com/getkirby/kql) | 151 | MIT | PHP | Kirby's Query Language API combines the flexibility of Kirby's data structures, the power of GraphQL and the… |
 
 ## Business apps
@@ -238,13 +239,12 @@ _Updated 2026-12-23 13:42 UTC · 391 projects_
 | [mark-when/antemeridiem](https://github.com/mark-when/antemeridiem) | 4.9k | MIT | TypeScript | Ante Meridiem - markwhen and markdown editor |
 | [jishenghua/jshERP](https://github.com/jishenghua/jshERP) | 4.8k | Apache-2.0 | Java | 管伊佳ERP（原名华夏ERP）基于SpringBoot框架和SaaS模式，立志为中小企业提供开源好用的ERP软件，目前专注进销存+财务功能。主要模块有零售管理、采购管理、销售管理、仓库管理、财务管理、报表查询、系统管理… |
 | [Volmarg/personal-management-system](https://github.com/Volmarg/personal-management-system) | 4.2k | MIT | PHP | Your web application for managing personal data. |
-| [javahuang/SurveyKing](https://github.com/javahuang/SurveyKing) | 4.0k | MIT | Java | One command to deploy a more powerful, self‑hosted alternative to SurveyMonkey. |
 | [chrisvel/tududi](https://github.com/chrisvel/tududi) | 3.6k | MIT | JavaScript | A calm, open system for organizing life and work. Tasks, projects, notes, areas, and smart workflows - self-h… |
 | [ONLYOFFICE/CommunityServer](https://github.com/ONLYOFFICE/CommunityServer) | 3.2k | Apache-2.0 | C# | Free open source office suite with business productivity tools: document and project management, CRM, mail ag… |
 | [frappe/frappe_docker](https://github.com/frappe/frappe_docker) | 2.7k | MIT | Python | Docker environment for developing, deploying, and running Frappe applications (ERPNext and custom apps) in pr… |
 | [Hexagon/croner](https://github.com/Hexagon/croner) | 2.6k | MIT | TypeScript | Trigger functions or evaluate cron expressions in JavaScript or TypeScript. No dependencies. Most features. N… |
 | [jmaupetit/Watson](https://github.com/jmaupetit/Watson) | 2.6k | MIT | Python | :watch: A wonderful CLI to track your time! |
-| [laravel/cashier-stripe](https://github.com/laravel/cashier-stripe) | 2.5k | MIT | PHP | Laravel Cashier provides an expressive, fluent interface to Stripe's subscription billing services. |
+| [laravel/cashier-stripe](https://github.com/laravel/cashier-stripe) | 2.6k | MIT | PHP | Laravel Cashier provides an expressive, fluent interface to Stripe's subscription billing services. |
 | [Django-CRM/Django-CRM](https://github.com/Django-CRM/Django-CRM) | 2.5k | MIT | Python | BottleCRM: free, open-source (MIT) Django CRM with sales, support tickets and invoicing in one app. Unlimited… |
 | [Yutong-Zhou-cv/Awesome-Text-to-Image](https://github.com/Yutong-Zhou-cv/Awesome-Text-to-Image) | 2.4k | MIT |  | (ෆ`꒳´ෆ) A Survey on Text-to-Image Generation/Synthesis. |
 | [DHTMLX/gantt](https://github.com/DHTMLX/gantt) | 1.9k | MIT | TypeScript | JavaScript Gantt Chart |
@@ -268,22 +268,22 @@ _Updated 2026-12-23 13:42 UTC · 391 projects_
 | [SolidInvoice/SolidInvoice](https://github.com/SolidInvoice/SolidInvoice) | 1.0k | MIT | PHP | Simple and elegant invoicing solution. |
 | [twisted/towncrier](https://github.com/twisted/towncrier) | 940 | MIT | Python | Manage the release notes for your project. |
 | [abap2xlsx/abap2xlsx](https://github.com/abap2xlsx/abap2xlsx) | 892 | Apache-2.0 | ABAP | Generate your professional Excel spreadsheet from ABAP |
-| [dotpm/obsidian-pm](https://github.com/dotpm/obsidian-pm) | 805 | MIT | TypeScript | Project management inside Obsidian. Table, Gantt and Kanban over plain Markdown notes, with a local API for a… |
+| [dotpm/obsidian-pm](https://github.com/dotpm/obsidian-pm) | 806 | MIT | TypeScript | Project management inside Obsidian. Table, Gantt and Kanban over plain Markdown notes, with a local API for a… |
 | [RARgames/4gaBoards](https://github.com/RARgames/4gaBoards) | 748 | MIT | JavaScript | Straightforward realtime kanban boards management for intuitive task tracking. 4ga Boards features an elegant… |
-| [kubestellar/kubestellar](https://github.com/kubestellar/kubestellar) | 735 | Apache-2.0 | Go | KubeStellar - a flexible solution for multi-cluster configuration management for edge, multi-cloud, and hybri… |
+| [kubestellar/kubestellar](https://github.com/kubestellar/kubestellar) | 736 | Apache-2.0 | Go | KubeStellar - a flexible solution for multi-cluster configuration management for edge, multi-cloud, and hybri… |
 | [yuz9yuz/Awesome-Scientific-Language-Models](https://github.com/yuz9yuz/Awesome-Scientific-Language-Models) | 670 | MIT |  | A Comprehensive Survey of Scientific Large Language Models and Their Applications in Scientific Discovery (EM… |
 | [etewiah/property_web_builder](https://github.com/etewiah/property_web_builder) | 656 | MIT | Ruby | Create a fully featured real estate website on Rails in minutes! ⛺ |
-| [ljtn/epiq](https://github.com/ljtn/epiq) | 597 | MIT | TypeScript | Issue tracker for teams and agents, built on Git. Local-first, in the terminal or the browser. Replay the boa… |
-| [coollabsio/shoutrrr](https://github.com/coollabsio/shoutrrr) | 582 | Apache-2.0 | PHP | An open-source alternative to Buffer, Typefully, and Hootsuite. Write once and schedule everywhere. |
-| [thunderbird/appointment](https://github.com/thunderbird/appointment) | 565 | MPL-2.0 | Python | Invite others to grab times on your calendar. Choose a date. Make appointments as easy as it gets. |
-| [useopendesk/opendesk](https://github.com/useopendesk/opendesk) | 547 | Apache-2.0 | Go | The open-source support inbox + live chat and inbox collaboration for teams |
+| [ljtn/epiq](https://github.com/ljtn/epiq) | 599 | MIT | TypeScript | Issue tracker for teams and agents, built on Git. Local-first, in the terminal or the browser. Replay the boa… |
+| [coollabsio/shoutrrr](https://github.com/coollabsio/shoutrrr) | 584 | Apache-2.0 | PHP | An open-source alternative to Buffer, Typefully, and Hootsuite. Write once and schedule everywhere. |
+| [thunderbird/appointment](https://github.com/thunderbird/appointment) | 566 | MPL-2.0 | Python | Invite others to grab times on your calendar. Choose a date. Make appointments as easy as it gets. |
+| [useopendesk/opendesk](https://github.com/useopendesk/opendesk) | 548 | Apache-2.0 | Go | The open-source support inbox + live chat and inbox collaboration for teams |
 | [Rythe-Interactive/Rythe-Engine](https://github.com/Rythe-Interactive/Rythe-Engine) | 537 | MIT | C++ | Rythe is a data-oriented C++20 game engine built to make optimal use of modern hardware. |
 | [lubusIN/gymie](https://github.com/lubusIN/gymie) | 526 | MIT | PHP | Open-core gym, fitness studio, and club management platform built with Laravel and FilamentPHP. |
 | [Ctrlpanel-gg/panel](https://github.com/Ctrlpanel-gg/panel) | 506 | MPL-2.0 | PHP | Free, easy-to-use billing solution for hosting providers with seamless Pterodactyl Panel integration |
+| [mutex-solutions/proxcloud](https://github.com/mutex-solutions/proxcloud) | 503 | Apache-2.0 | Go | Self-service cloud and usage billing for Proxmox VE: multi-tenant VMs, networks, managed Kubernetes, database… |
 | [uni-medical/Project-Imaging-X](https://github.com/uni-medical/Project-Imaging-X) | 503 | MIT | Python | Project Imaging-X: A Survey of 1000+ Open-Access Medical Imaging Datasets for Foundation Model Development |
-| [yona-projects/yona](https://github.com/yona-projects/yona) | 502 | Apache-2.0 | Kotlin | Project Hosting SW |
 | [StevenWeathers/thunderdome-planning-poker](https://github.com/StevenWeathers/thunderdome-planning-poker) | 501 | Apache-2.0 | Go | ⚡ Thunderdome is a free, open source planning poker, retrospectives and story mapping for agile teams, in the… |
-| [mutex-solutions/proxcloud](https://github.com/mutex-solutions/proxcloud) | 497 | Apache-2.0 | Go | Self-service cloud and usage billing for Proxmox VE: multi-tenant VMs, networks, managed Kubernetes, database… |
+| [yona-projects/yona](https://github.com/yona-projects/yona) | 501 | Apache-2.0 | Kotlin | Project Hosting SW |
 | [venturedrake/laravel-crm](https://github.com/venturedrake/laravel-crm) | 480 | MIT | PHP | Open Source Laravel CRM Package |
 | [thiagopena/djangoSIGE](https://github.com/thiagopena/djangoSIGE) | 472 | MIT | Python | Sistema Integrado de Gestão Empresarial baseado em Django |
 | [hassio-addons/app-grocy](https://github.com/hassio-addons/app-grocy) | 471 | MIT | Dockerfile | Grocy - Home Assistant Community Apps |
@@ -294,7 +294,7 @@ _Updated 2026-12-23 13:42 UTC · 391 projects_
 | [nateherkai/snagtime](https://github.com/nateherkai/snagtime) | 424 | MIT | TypeScript | Free, self-hostable scheduling app with booking links, Google Calendar sync, SMTP notifications, and Stripe t… |
 | [relaticle/flowforge](https://github.com/relaticle/flowforge) | 422 | MIT | PHP | Laravel Kanban boards with intelligent pagination, drag-and-drop ordering, and flexible integration patterns… |
 | [linwhitehat/ETA-Resource](https://github.com/linwhitehat/ETA-Resource) | 411 | MIT |  | Materials about Encrypted Traffic Analysis |
-| [lsfusion-solutions/mycompany](https://github.com/lsfusion-solutions/mycompany) | 407 | Apache-2.0 | lsFusion | Free, open-source, self-hosted ERP and CRM for small businesses: inventory, invoicing, manufacturing, sales,… |
+| [lsfusion-solutions/mycompany](https://github.com/lsfusion-solutions/mycompany) | 406 | Apache-2.0 | lsFusion | Free, open-source, self-hosted ERP and CRM for small businesses: inventory, invoicing, manufacturing, sales,… |
 | [xiweicheng/tms](https://github.com/xiweicheng/tms) | 389 | MIT | JavaScript | 基于频道模式的团队沟通协作+轻量级任务看板，支持mardown、富文本、在线表格和思维导图的团队博文wiki，i18n国际化翻译管理的响应式web开源团队协作系统。 |
 | [BlizD/Tasks](https://github.com/BlizD/Tasks) | 388 | Apache-2.0 | 1C Enterprise | Трекер задач. Конфигурация 1с: канбан доска, загрузка изменений из хранилища, выпуск релизов, учет времени |
 | [ArtisanCloud/PowerX](https://github.com/ArtisanCloud/PowerX) | 386 | Apache-2.0 | Go | PowerX是一款为中型企业做数字化转型，智能化升级为基础的系统底座。并以插件作为容器，承载业务能力的智能生态。 |
@@ -302,31 +302,31 @@ _Updated 2026-12-23 13:42 UTC · 391 projects_
 | [kcsujeet/ilamy-calendar](https://github.com/kcsujeet/ilamy-calendar) | 356 | MIT | TypeScript | A modern, open-source Full Calendar alternative for React. Month, week, day, and year views with drag-and-dro… |
 | [nfrastack/container-freescout](https://github.com/nfrastack/container-freescout) | 356 | MIT | Dockerfile | Containerized web based help desk and shared inbox |
 | [Zaloog/kanban-python](https://github.com/Zaloog/kanban-python) | 353 | MIT | Python | Kanban Terminal App written in Python |
+| [matheusmongarde/pulse](https://github.com/matheusmongarde/pulse) | 348 | MIT | TypeScript | 🫀 Sistema para clínicas grátis e open source: agenda com sinal no Pix, recepção com caixa, prontuário com cor… |
 | [raystack/frontier](https://github.com/raystack/frontier) | 346 | Apache-2.0 | Go | Frontier is an all-in-one user management platform that provides identity, access and billing management to h… |
-| [matheusmongarde/pulse](https://github.com/matheusmongarde/pulse) | 344 | MIT | TypeScript | 🫀 Sistema para clínicas grátis e open source: agenda com sinal no Pix, recepção com caixa, prontuário com cor… |
 | [valeriansaliou/node-sales-tax](https://github.com/valeriansaliou/node-sales-tax) | 341 | MIT | JavaScript | :moneybag: International sales tax calculator for Node (offline, but provides optional online VAT number frau… |
 | [linhuixiao/Awesome-Visual-Grounding](https://github.com/linhuixiao/Awesome-Visual-Grounding) | 334 | Apache-2.0 | Shell | [TPAMI 2025] Towards Visual Grounding: A Survey |
 | [Yuxing-Wang-THU/SurveyBrainBody](https://github.com/Yuxing-Wang-THU/SurveyBrainBody) | 328 | Apache-2.0 |  | [IEEE TEVC] Embodied Co-Design for Rapidly Evolving Agents: Taxonomy, Frontiers, and Challenges |
 | [Akshat4112/school-erp](https://github.com/Akshat4112/school-erp) | 325 | MIT | PHP | SchoolERP Project is School ERP System which has various features as students management,accounts management,… |
 | [Zaloog/kanban-tui](https://github.com/Zaloog/kanban-tui) | 293 | MIT | Python | Task Manager with a TUI written in Python and usable by agents |
 | [gingerbeardman/stapler](https://github.com/gingerbeardman/stapler) | 282 | MIT | Swift | My take on the classic Macintosh app Stapler (with a little bit of LaunchList) |
-| [Halley-Lab/Awesome-3D-Coding](https://github.com/Halley-Lab/Awesome-3D-Coding) | 278 | MIT |  | Papers, benchmarks, datasets, and tools for 3D coding, from parametric CAD to interactive worlds. |
-| [larksuite/meegle-cli](https://github.com/larksuite/meegle-cli) | 275 | MIT | Go | Command-line tool for Meegle (Lark Project). Manage work items, schedules, and data from your terminal — no b… |
+| [larksuite/meegle-cli](https://github.com/larksuite/meegle-cli) | 276 | MIT | Go | Command-line tool for Meegle (Lark Project). Manage work items, schedules, and data from your terminal — no b… |
 | [HolonProduction/godot_kanban_tasks](https://github.com/HolonProduction/godot_kanban_tasks) | 273 | MIT | GDScript | Another kanban board plugin for the godot engine. |
+| [Halley-Lab/Awesome-3D-Coding](https://github.com/Halley-Lab/Awesome-3D-Coding) | 273 | MIT |  | Papers, benchmarks, datasets, and tools for 3D coding, from parametric CAD to interactive worlds. |
 | [laravel/cashier-paddle](https://github.com/laravel/cashier-paddle) | 272 | MIT | PHP | Cashier Paddle provides an expressive, fluent interface to Paddle's subscription billing services. |
 | [heshanera/HealthPlus](https://github.com/heshanera/HealthPlus) | 267 | Apache-2.0 | Java | A Management System for a Health Care Facility. The system includes Registration of patients, Making appointm… |
 | [OrienteerBAP/Orienteer](https://github.com/OrienteerBAP/Orienteer) | 259 | Apache-2.0 | Java | Business Application Platform - no-code/low-code platform to build business applications |
 | [TUM-AVS/FM-AD-Survey](https://github.com/TUM-AVS/FM-AD-Survey) | 255 | Apache-2.0 | Python | [Survey Paper] This repository collects research papers of large Foundation Models for Scenario Generation an… |
-| [vergil-lai/print-bridge](https://github.com/vergil-lai/print-bridge) | 247 | Apache-2.0 | Rust | An open-source local print agent that enables silent printing from web applications.一个开源本地打印代理，让 Web 应用实现稳定的静… |
+| [vergil-lai/print-bridge](https://github.com/vergil-lai/print-bridge) | 248 | Apache-2.0 | Rust | An open-source local print agent that enables silent printing from web applications.一个开源本地打印代理，让 Web 应用实现稳定的静… |
 | [ankane/or-tools-ruby](https://github.com/ankane/or-tools-ruby) | 229 | Apache-2.0 | Ruby | Operations research tools for Ruby |
 | [nearbeach/NearBeach](https://github.com/nearbeach/NearBeach) | 226 | MIT | CSS | NearBeach is an open sourced project management tool, helping you keep track of your project. You can track r… |
 | [hugoj0s3/NaturalCron](https://github.com/hugoj0s3/NaturalCron) | 225 | MIT | C# | Human-readable schedule expressions for .NET (C#): write "every day at 9am except sunday" instead of cron. Ti… |
 | [Cyclenerd/google-cloud-pricing-cost-calculator](https://github.com/Cyclenerd/google-cloud-pricing-cost-calculator) | 224 | Apache-2.0 | Perl | 💸 Calculate estimated monthly costs of Google Cloud Platform products and resources via YAML files and CLI pr… |
 | [svar-widgets/react-gantt](https://github.com/svar-widgets/react-gantt) | 224 | MIT | JavaScript | React Gantt chart with tasks, dependencies, & flexible timeline configuration. |
 | [vcs-python/vcspull](https://github.com/vcs-python/vcspull) | 214 | MIT | Python | 🔄 Synchronize projects via yaml/json manifest. Built using libvcs. |
+| [matheusmongarde/rito](https://github.com/matheusmongarde/rito) | 210 | MIT | JavaScript | Sistema aberto para escritórios de advocacia: prazos, processos (DataJud/DJEN), clientes, WhatsApp, agenda, f… |
 | [zh667/TokenLedger](https://github.com/zh667/TokenLedger) | 205 | MIT | JavaScript | Relay-site attributed token usage for DeepSeek Harness — zero config, no credentials |
 | [Toyhom/awesome-computational-character-modeling](https://github.com/Toyhom/awesome-computational-character-modeling) | 204 | MIT | TeX | Survey companion for Computational Character Modeling: role-playing methods, data foundations, and evaluation… |
-| [matheusmongarde/rito](https://github.com/matheusmongarde/rito) | 203 | MIT | JavaScript | Sistema aberto para escritórios de advocacia: prazos, processos (DataJud/DJEN), clientes, WhatsApp, agenda, f… |
 | [microsoft/vscode-java-dependency](https://github.com/microsoft/vscode-java-dependency) | 201 | MIT | TypeScript | Manage Java projects in Visual Studio Code. |
 | [Sanssssssssssssssss/ERP-agent](https://github.com/Sanssssssssssssssss/ERP-agent) | 200 | MIT | Python | A Windows workbench and native Python Pi harness for Odoo 19: approved business actions, state readback, trac… |
 | [jfqd/redmine_helpdesk](https://github.com/jfqd/redmine_helpdesk) | 198 | MIT | Ruby | Lightweight helpdesk plugin for redmine. |
@@ -337,24 +337,22 @@ _Updated 2026-12-23 13:42 UTC · 391 projects_
 | [kubernetes-sigs/node-readiness-controller](https://github.com/kubernetes-sigs/node-readiness-controller) | 173 | Apache-2.0 | Go | Declarative node readiness for Kubernetes - gate scheduling with taints until node infrastructure (CNI, GPU,… |
 | [jsubroto/flow](https://github.com/jsubroto/flow) | 172 | MIT | Rust | A keyboard-first Kanban board for your terminal workflows |
 | [rameerez/usage_credits](https://github.com/rameerez/usage_credits) | 169 | MIT | Ruby | 💳✨ Add usage-based credits to your Rails app |
-| [Panelica/pnlcs](https://github.com/Panelica/pnlcs) | 164 | MIT | PHP | Open-source WHMCS alternative self-hosted hosting billing & client portal. Laravel 13 + MySQL. Invoicing, dom… |
-| [pigontech/inkvoice](https://github.com/pigontech/inkvoice) | 163 | MIT | TypeScript | Self-hostable open-source invoicing for freelancers & small teams; invoices, online payments, expenses, multi… |
+| [Panelica/pnlcs](https://github.com/Panelica/pnlcs) | 165 | MIT | PHP | Open-source WHMCS alternative self-hosted hosting billing & client portal. Laravel 13 + MySQL. Invoicing, dom… |
+| [pigontech/inkvoice](https://github.com/pigontech/inkvoice) | 164 | MIT | TypeScript | Self-hostable open-source invoicing for freelancers & small teams; invoices, online payments, expenses, multi… |
 | [StackExchange/Survey](https://github.com/StackExchange/Survey) | 163 | Apache-2.0 | Svelte | The official repo for the Stack Overflow Developer Survey |
-| [Alihanymandour/bahrain-flip-finder](https://github.com/Alihanymandour/bahrain-flip-finder) | 162 | MIT | HTML | Community-built Bahrain deal finder for Discord and Telegram with smart checks and rich features |
 | [ivanarama/onebase](https://github.com/ivanarama/onebase) | 156 | MIT | Go | Открытая бизнес-платформа со знакомым DSL для учётных задач, написанная на Go — open business platform with a… |
 | [Kikobeats/tom](https://github.com/Kikobeats/tom) | 156 | MIT | JavaScript | Tom microservice toolkit for Stripe customers, subscription plans, email, and notifications. |
 | [xiwcx/obsidian-bases-kanban](https://github.com/xiwcx/obsidian-bases-kanban) | 156 | MIT | TypeScript | A kanban-style drag-and-drop custom view for Obsidian Bases that allows you to organize your notes into colum… |
 | [rubenarslan/formr.org](https://github.com/rubenarslan/formr.org) | 153 | BSD-3-Clause | PHP | Chain simple surveys into longer runs to build complex studies. Use R to generate pretty feedback and complex… |
-| [campfirium/obsidian-tile-line-base](https://github.com/campfirium/obsidian-tile-line-base) | 151 | MIT | TypeScript | The Native Plain-Text Database for Obsidian. Build Tables, Kanban, and Slides with Zero Frontmatter. |
 
 ## Automation & internal tools
 
 | Repo | Stars | Licence | Language | Description |
 |---|---:|---|---|---|
-| [localsend/localsend](https://github.com/localsend/localsend) | 105.8k | Apache-2.0 | Dart | An open-source cross-platform alternative to AirDrop |
+| [localsend/localsend](https://github.com/localsend/localsend) | 106.0k | Apache-2.0 | Dart | An open-source cross-platform alternative to AirDrop |
 | [9001/copyparty](https://github.com/9001/copyparty) | 47.7k | MIT | Python | Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media inde… |
-| [schollz/croc](https://github.com/schollz/croc) | 41.2k | MIT | Go | Easily and securely send things from one computer to another :crocodile: :package: |
-| [temporalio/temporal](https://github.com/temporalio/temporal) | 25.2k | MIT | Go | Temporal service |
+| [schollz/croc](https://github.com/schollz/croc) | 41.3k | MIT | Go | Easily and securely send things from one computer to another :crocodile: :package: |
+| [temporalio/temporal](https://github.com/temporalio/temporal) | 25.3k | MIT | Go | Temporal service |
 | [node-red/node-red](https://github.com/node-red/node-red) | 24.0k | Apache-2.0 | JavaScript | Low-code programming for event-driven applications |
 | [baidu/amis](https://github.com/baidu/amis) | 18.9k | Apache-2.0 | TypeScript | 前端低代码框架，通过 JSON 配置就能生成各种页面。 |
 | [apereo/cas](https://github.com/apereo/cas) | 11.4k | Apache-2.0 | Java | Apereo CAS - Identity & Single Sign On for all earthlings and beyond. |
@@ -403,23 +401,23 @@ _Updated 2026-12-23 13:42 UTC · 391 projects_
 | [ValueMelody/melody-auth](https://github.com/ValueMelody/melody-auth) | 665 | MIT | TypeScript | A turnkey OAuth & authentication system, designed for both Cloudflare Workers and Node.js |
 | [toki-plus/video-mover](https://github.com/toki-plus/video-mover) | 660 | MIT | Python | Video Mover is a Python workflow for video processing, metadata generation, scheduling, and multi-platform pu… |
 | [fynks/debrid-services-comparison](https://github.com/fynks/debrid-services-comparison) | 651 | MIT | TypeScript | Compare leading debrid / multi-hoster services for pricing, host coverage, policies & tools. |
-| [AtomGraph/LinkedDataHub](https://github.com/AtomGraph/LinkedDataHub) | 646 | Apache-2.0 | XSLT | The low-code Knowledge Graph application platform. Apache license. |
+| [AtomGraph/LinkedDataHub](https://github.com/AtomGraph/LinkedDataHub) | 646 | Apache-2.0 | Java | The low-code Knowledge Graph application platform. Apache license. |
 | [slowlyo/owl-admin](https://github.com/slowlyo/owl-admin) | 620 | MIT | PHP | 🎈 Owl Admin : 基于 laravel 和 amis 开发的后台框架, 友好的组件使用体验, 可轻松实现复杂页面, 内置代码生成器, 让开发者快速搭建后台管理系统 |
-| [temporalio/sdk-rust](https://github.com/temporalio/sdk-rust) | 565 | MIT | Rust | Temporal Rust & Core SDKs |
+| [temporalio/sdk-rust](https://github.com/temporalio/sdk-rust) | 564 | MIT | Rust | Temporal Rust & Core SDKs |
 | [TotallyInformation/node-red-contrib-uibuilder](https://github.com/TotallyInformation/node-red-contrib-uibuilder) | 531 | Apache-2.0 | JavaScript | Easily create data-driven web UI's for Node-RED. Single- & Multi-page. Multiple UI's. Work with existing web… |
 | [suitenumerique/drive](https://github.com/suitenumerique/drive) | 502 | MIT | Python | A collaborative file sharing and document management platform that scales. Built with Django and React. |
 | [Tanq16/local-content-share](https://github.com/Tanq16/local-content-share) | 500 | MIT | HTML | Self-hosted app with browser frontend that enables sharing and storing text snippets and files. Also includes… |
 | [mjpclab/go-http-file-server](https://github.com/mjpclab/go-http-file-server) | 490 | MIT | Go | Simple command line based HTTP file server to share local file system |
 | [abdfnx/tran](https://github.com/abdfnx/tran) | 448 | MIT | Go | 🖥 Securely transfer and send anything between computers with TUI. |
 | [RoastSlav/quickdrop](https://github.com/RoastSlav/quickdrop) | 435 | MIT | Java | QuickDrop is an easy-to-use file sharing application that allows users to upload files without an account, ge… |
-| [jR4dh3y/BoxBox](https://github.com/jR4dh3y/BoxBox) | 379 | MIT | Go | A modern, self-hosted web based file manager for your homelab. Built in Go, SvelteKit & GPUI |
+| [jR4dh3y/BoxBox](https://github.com/jR4dh3y/BoxBox) | 380 | MIT | Go | A modern, self-hosted web based file manager for your homelab. Built in Go, SvelteKit & GPUI |
 | [Sanyam-G/Airpipe](https://github.com/Sanyam-G/Airpipe) | 363 | MIT | Go | Send files between your terminal and any phone or computer by scanning a QR code. End-to-end encrypted, with… |
 | [apache/syncope](https://github.com/apache/syncope) | 347 | Apache-2.0 | Java | Apache Syncope |
 | [pneumaticapp/pneumaticworkflow](https://github.com/pneumaticapp/pneumaticworkflow) | 326 | Apache-2.0 | Python | Free and source-available Apache 2.0 licensed lightweight workflow automation tool. |
 | [pgflow-dev/pgflow](https://github.com/pgflow-dev/pgflow) | 317 | Apache-2.0 | PLpgSQL | Postgres-centric workflow engine with deep integration with Supabase |
+| [brunnojob/source-coppy](https://github.com/brunnojob/source-coppy) | 275 | MIT | JavaScript | Construtor gratuito de sites para brasileiros: 376 modelos, editor visual, páginas personalizáveis e exportaç… |
 | [saeloun/miru-web](https://github.com/saeloun/miru-web) | 272 | MIT | Ruby | Miru \| Time Tracking and Invoicing and Employee Benefits. Built using Ruby On Rails and ReactJS |
-| [brunnojob/source-coppy](https://github.com/brunnojob/source-coppy) | 259 | MIT | Python | Construtor gratuito de sites para brasileiros: 376 modelos, editor visual, páginas personalizáveis e exportaç… |
-| [zigflow/zigflow](https://github.com/zigflow/zigflow) | 248 | Apache-2.0 | Go | Define durable workflows in YAML, powered by Temporal |
+| [zigflow/zigflow](https://github.com/zigflow/zigflow) | 249 | Apache-2.0 | Go | Define durable workflows in YAML, powered by Temporal |
 | [hassancs91/PyRun](https://github.com/hassancs91/PyRun) | 178 | MIT | Python | A self-hosted Python script automation platform. Upload a script, schedule it, monitor it — nothing else to c… |
 | [link-society/flowg](https://github.com/link-society/flowg) | 172 | MIT | Go | Low Code / Visual Scripting log processing software |
-| [BespredeL/MacroDroid](https://github.com/BespredeL/MacroDroid) | 167 | MIT |  | MacroDroid macros collection for Android automation: control your Android via Telegram, automate tasks, monit… |
+| [BespredeL/MacroDroid](https://github.com/BespredeL/MacroDroid) | 170 | MIT |  | MacroDroid macros collection for Android automation: control your Android via Telegram, automate tasks, monit… |
